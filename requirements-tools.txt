@@ -1,0 +1,5 @@
+##start##
+-c constraints-tested.txt
+numpy>=1.26
+biopython>=1.85,<2
+##end##

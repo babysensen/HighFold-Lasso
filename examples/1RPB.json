@@ -1,0 +1,5 @@
+{
+  "ring_length": 9,
+  "loop_length": 6,
+  "disulfides": [[1, 13], [7, 19]]
+}
